@@ -43,15 +43,27 @@ chief-keef-streams-analysis/
    ```bash
    python -m venv .venv
    ```
-2. Ative o ambiente:
+2. Ative o ambiente no Windows:
    ```bash
    .venv\Scripts\activate
+   ```
+   Ou no Linux/macOS:
+   ```bash
+   source .venv/bin/activate
    ```
 3. Instale as dependências:
    ```bash
    pip install -r requirements.txt
    ```
 4. Abra o notebook em `notebooks/eda.ipynb`.
+
+## Definição das métricas
+- **Streams médios:** média de streams por projeto no período.
+- **Streams medianos:** valor central por projeto, menos sensível a extremos.
+- **Streams totais:** soma dos streams dos projetos no período.
+- **Projetos:** quantidade de lançamentos usados em cada agregação.
+
+Os totais mostram o volume agregado. Para comparar desempenho entre projetos, use a média ou a mediana.
 
 ## Metodologia
 - Leitura do dataset em CSV;
